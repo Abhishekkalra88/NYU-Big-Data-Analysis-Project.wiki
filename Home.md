@@ -12,7 +12,7 @@ is stored under the folder [Analysis-Code](https://github.com/Abhishekkalra88/NY
 
 [Analysis-Covid-HealthCare-Crime-MentalHealth.ipynb](https://github.com/Abhishekkalra88/NYU-Big-Data-Analysis-Project/blob/main/Analysis-Code/Analysis-Covid-HealthCare-Crime-MentalHealth.ipynb) - contains code for visualization and quantitative analysis(correlation and regression) of Covid on Public safety and healthcare security indicators. The documents further contains code for assessing impact of all socio-economic indicators on Mental Health.
 
-Files [Covid-Poverty-final.py](https://github.com/Abhishekkalra88/NYU-Big-Data-Analysis-Project/blob/main/Analysis-Code/covid-poverty-final.py)and  [covid-poverty-regression.py ](https://github.com/Abhishekkalra88/NYU-Big-Data-Analysis-Project/blob/main/Analysis-Code/covid-poverty-regression.py) - contains code for visualization and quantitative analysis(correlation and regression) of Covid on employment and homelessness(poverty).
+Files [Covid-Poverty-final.py](https://github.com/Abhishekkalra88/NYU-Big-Data-Analysis-Project/blob/main/Analysis-Code/covid-poverty-final.py)and  [covid-poverty-regression.py ](https://github.com/Abhishekkalra88/NYU-Big-Data-Analysis-Project/blob/main/Analysis-Code/covid-poverty-regression.py) - contains code for analysis of COVID's impact on employment and homelessness(poverty).
 
 ## Setup:
 Please install all the modules as per [requirements file](https://github.com/Abhishekkalra88/NYU-Big-Data-Analysis-Project/blob/main/requirements.txt).
